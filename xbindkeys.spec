@@ -1,10 +1,10 @@
 Summary:	Link keyboard and mouse input events with shell commands
 Name:		xbindkeys
 Version:	1.8.7
-Release:	2
+Release:	3
 License:	GPL
 Group:		System/X11
-URL:		https://hocwp.free.fr/xbindkeys/xbindkeys.html
+URL:		https://www.nongnu.org/xbindkeys/xbindkeys.html
 Source:		%{name}-%{version}.tar.gz
 BuildRequires:	autoconf
 BuildRequires:	automake
