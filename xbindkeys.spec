@@ -25,7 +25,10 @@ window manager and can capture all keyboard keys (e.g. Power, Wake...).
 
 %prep
 %autosetup -p1
-%build 
+%build
+# Guile 1.8 headers declare gsubr callbacks as SCM (*func)(). C23
+# reads that as SCM (*)(void), and the wrappers take SCM arguments.
+export CFLAGS="%{optflags} -std=gnu17"
 %configure
 %make_build
 
